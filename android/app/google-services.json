@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308855602896",
+    "project_id": "brislearngdgoc",
+    "storage_bucket": "brislearngdgoc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308855602896:android:a9caf00dc75fcf404868d5",
+        "android_client_info": {
+          "package_name": "com.example.brislearn_gdgoc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApyO-_68pfGjBVGYsbEx0uGCVaEe6R2vI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
